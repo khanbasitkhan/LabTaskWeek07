@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_Get a Free Trial_menu-58</name>
+   <tag></tag>
+   <elementGuidId>af3c61cc-534b-42d2-8b0d-dcbd93d35766</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@name='menu-58']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>select[name=&quot;menu-58&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>e3e1b666-f36b-404b-a40d-0a64d97d9575</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>wpcf7-form-control wpcf7-select</value>
+      <webElementGuid>a0485a8a-c025-4b69-9a52-810c1cbefec1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-invalid</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>69a47349-a3e0-4f40-912d-9f5b9a398252</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>menu-58</value>
+      <webElementGuid>edb4d563-6804-4793-ac95-a6ebdd1b26ca</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Select SubjectPythonWeb DesigningBiologyQuran PakMathematicsC++3D DesigningPhysicsChemistryEnglishGraphic Designing</value>
+      <webElementGuid>069d8d1c-ec1a-4043-9a1e-e41175a5bc94</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;wpcf7-f28964-p28970-o1&quot;)/form[@class=&quot;wpcf7-form init&quot;]/p[3]/span[@class=&quot;wpcf7-form-control-wrap&quot;]/span[@class=&quot;uael-cf7-select-custom&quot;]/select[@class=&quot;wpcf7-form-control wpcf7-select&quot;]</value>
+      <webElementGuid>f3e841db-dfdb-4591-aa20-d109f6787904</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@name='menu-58']</value>
+      <webElementGuid>f1b0ddf8-3ee0-4928-8e69-7dfe71e8fdcd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='wpcf7-f28964-p28970-o1']/form/p[3]/span/span/select</value>
+      <webElementGuid>1e7a2ce4-c554-424d-8717-a32966adf39d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Get a Free Trial'])[1]/following::select[1]</value>
+      <webElementGuid>2c66d223-0730-442d-a47d-6316a498a293</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Office:'])[1]/following::select[1]</value>
+      <webElementGuid>a9e72cbd-527f-46ea-b3e8-11a6571c02ed</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='United States'])[2]/preceding::select[2]</value>
+      <webElementGuid>2f572830-d280-45ee-9e1e-ca37f9dfbfbe</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='United Kingdom'])[2]/preceding::select[2]</value>
+      <webElementGuid>0cd5c8f3-4652-4524-a0ab-a68b4fee2f41</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//select</value>
+      <webElementGuid>dc20358d-4609-4b60-ae0b-5e61dd83b137</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@name = 'menu-58' and (text() = 'Select SubjectPythonWeb DesigningBiologyQuran PakMathematicsC++3D DesigningPhysicsChemistryEnglishGraphic Designing' or . = 'Select SubjectPythonWeb DesigningBiologyQuran PakMathematicsC++3D DesigningPhysicsChemistryEnglishGraphic Designing')]</value>
+      <webElementGuid>c8e041e6-bfb4-4023-9fc1-c01e8082b960</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
